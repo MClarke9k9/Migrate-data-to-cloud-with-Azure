@@ -1,4 +1,5 @@
 # Azure Blob Storage Migration with Terraform
+<img width="1505" height="642" alt="azcopy1" src="https://github.com/user-attachments/assets/ebaa34e6-2363-4319-9cda-47ac3d56b59f" />
 
 ## Overview
 
